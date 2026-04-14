@@ -1,0 +1,6 @@
+{
+  "entryPoints": ["./src/**/*.ts"],
+  "out": "./docs",
+  "name": "MAP_GENERATOR",
+  "excludePrivate": false
+}

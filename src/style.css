@@ -1,0 +1,69 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+
+  user-select: none;
+}
+
+.map-grid {
+  gap: 5px;
+}
+#app {
+  display: flex;
+  gap: 2rem;
+}
+
+.item {
+  border: 1px dashed #aaa;
+}
+
+.item:hover {
+  cursor: pointer;
+  border: 1px dashed #f00;
+}
+.item.selected {
+  border: 1px solid #f00;
+}
+
+.select {
+  background-color: rgba(255, 174, 0, 0.534);
+  position: absolute;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  text-align: center;
+}
+canvas {
+  will-change: transform;
+}
+
+.paste-target {
+  outline: 1px dashed #00cc00;
+  position: relative;
+}
+
+.context-menu {
+  font-size: 14px;
+  min-width: 200px;
+  border-radius: 4px;
+  overflow: hidden;
+  position: absolute;
+  background-color: #181818;
+}
+
+.context-menu-item {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.context-menu-item:hover {
+  background-color: #212121;
+}
